@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "secretctl"
+version = "0.1.0"
+description = "Small CLI for managing local Docker secret files from a tracked manifest."
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+authors = [
+  { name = "secretctl contributors" }
+]
+dependencies = []
+
+[project.scripts]
+secretctl = "secretctl.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
